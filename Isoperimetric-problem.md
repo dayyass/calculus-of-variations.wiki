@@ -1,3 +1,5 @@
+Simplest problem can be posed not only in the one-dimensional, but also in the multidimensional case:
+
 <img src="https://render.githubusercontent.com/render/math?math=I_0(x) = \int_{t_0}^{t_1} f_0(t, x(t), \dot x(t)) dt \to extr"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=I_1(x) = \int_{t_0}^{t_1} f_1(t, x(t), \dot x(t)) dt = \alpha_1"><br/>
 ...<br/>
