@@ -5,7 +5,7 @@
 <img src="https://render.githubusercontent.com/render/math?math=x(t_0) = x_0"><br/>
 <img src="https://render.githubusercontent.com/render/math?math=x(t_1) = x_1"><br/>
 
-This is the task of findinig an extrema in continuously differentiable functions space
+This is the task of finding an extrema in continuously differentiable functions space
 <img src="https://render.githubusercontent.com/render/math?math=C^1([t_0, t_1], \mathbb{R})">
 , where:
 
