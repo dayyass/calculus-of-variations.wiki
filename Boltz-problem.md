@@ -1,4 +1,4 @@
-<img src="https://render.githubusercontent.com/render/math?math=B(x) = \int_{t_0}^{t_1} L(t, x(t), \dot x(t) %2B l(x(t_0), x(t_1)) dt \to extr"><br/>
+<img src="https://render.githubusercontent.com/render/math?math=B(x) = \int_{t_0}^{t_1} L(t, x(t), \dot x(t)) %2B l(x(t_0), x(t_1)) dt \to extr"><br/>
 
 This is unconstrained optimization problem of finding an extrema in continuously differentiable functions space
 <img src="https://render.githubusercontent.com/render/math?math=C^1([t_0, t_1], \mathbb{R})">
