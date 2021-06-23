@@ -6,3 +6,5 @@ Here you can get acquainted with the formulation of the following problems:
 - [Isoperimetric problem](https://github.com/dayyass/calculus_of_variations/wiki/Isoperimetric-problem)
 - [Higher derivatives problem](https://github.com/dayyass/calculus_of_variations/wiki/Higher-derivatives-problem)
 - [Multidimensional problem](https://github.com/dayyass/calculus_of_variations/wiki/Multidimensional-problem)
+
+List of [**allowed functions**](https://github.com/dayyass/calculus_of_variations/wiki/Allowed-functions).
